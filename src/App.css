@@ -42,3 +42,13 @@ h2 {
   margin-top: 80px;
 }
 /*-------left-content----------*/
+.home {
+  display: flex;
+}
+.left-content,
+.right-content {
+  width: 50%;
+}
+.content {
+  padding: 30px;
+}
