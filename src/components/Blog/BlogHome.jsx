@@ -1,7 +1,10 @@
 const BlogHome = ( ) => {
     return (
         <>
-            blogHome
+            <section className="home">
+                <div className="left-content"></div>
+                <div className="right-content"></div>
+            </section>
         </>
     )
 }

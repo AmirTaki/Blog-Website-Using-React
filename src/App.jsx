@@ -7,7 +7,6 @@ function App() {
 
   return (
     <>
-      <h1>BlogHome</h1>
       <BlogHome />
     </>
   )
