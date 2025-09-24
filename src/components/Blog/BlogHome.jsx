@@ -18,7 +18,14 @@ const BlogHome = ( ) => {
                 <div className="left-content">
                     {data.map((value) => {
                         return(
-                            
+                            <div className="content">  
+                                <div className="logo">
+                                    <h1>M</h1>
+                                </div>
+                                <div className="home-img">
+                                    <img src={src.cover} alt="" />
+                                </div>
+                            </div>
                         )
                     })}
                 </div>
