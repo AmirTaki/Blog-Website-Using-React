@@ -37,3 +37,8 @@ h2 {
   grid-template-columns: repeat(3, 1fr);
   grid-gap: 30px;
 }
+
+.top {
+  margin-top: 80px;
+}
+/*-------left-content----------*/
