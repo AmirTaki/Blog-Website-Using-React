@@ -30,10 +30,13 @@ const BlogHome = ( ) => {
                                     <p>{value.paraOne}</p>
                                     <span>{value.name}</span>
                                 </div>
-                                <div className="text">
-                                    <h1>{value.titleOne}</h1>
-                                    <p>{value.paraOne}</p>
+                               
+                                <div className="text text2">
+                                    <h1>{value.titletwo}</h1>
+                                    <p>{value.paraTwo}</p>
+                                    <span>{value.name}</span>
                                 </div>
+                               
                             </div>
                         )
                     })}
