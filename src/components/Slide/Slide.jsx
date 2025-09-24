@@ -1,5 +1,5 @@
-import "slick-carousel/slick/slick.css"
-import "slick-carousel/slick/slick-theme.css"
+import "slick-carousel/slick/slick.css";
+import "slick-carousel/slick/slick-theme.css";
 import Slider from "react-slick"
 
 const Slide = () => {
@@ -13,26 +13,26 @@ const Slide = () => {
     }
     return(
         <>
-            <Slider {...settings}>
-                <div>
-                    <h3>1</h3>
+      <>
+      <div className='slide'>
+        <Slider {...settings}>
+          {Sdata.map((value) => {
+            return (
+              <div className='box'>
+                <div className='img'>
+                  <img src={value.cover} alt='' />
                 </div>
-                <div>
-                    <h3>2</h3>
+                <div className='text'>
+                  <span>{value.category}</span>
+                  <h2>{value.title}</h2>
+                  <p>{value.desc}</p>
                 </div>
-                <div>
-                    <h3>3</h3>
-                </div>
-                <div>
-                    <h3>4</h3>
-                </div>
-                <div>
-                    <h3>5</h3>
-                </div>
-                <div>
-                    <h3>6</h3>
-                </div>
-                </Slider>
+              </div>
+            )
+          })}
+        </Slider>
+      </div>
+    </>
         </>
     )
 }
