@@ -15,7 +15,13 @@ const BlogHome = ( ) => {
     return (
         <>
             <section className="home">
-                <div className="left-content"></div>
+                <div className="left-content">
+                    {data.map((value) => {
+                        return(
+                            
+                        )
+                    })}
+                </div>
                 <div className="right-content"></div>
             </section>
         </>
