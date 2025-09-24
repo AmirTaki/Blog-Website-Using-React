@@ -9,7 +9,7 @@ const BlogHome = ( ) => {
             name: "By Jasmin Smith",
             subTitle: "How to Shop Mindfully",
             qrCode: "/images/qrcode.png",
-            cover: "/Images/blog5.jpg",
+            cover: "/images/blog5.jpg",
         }
     ]
     return (
