@@ -90,3 +90,17 @@ h2 {
 .left-content .text p {
   margin: 20px 0 5px 0;
 }
+
+.left-content .text span {
+  color: crimson;
+  font-size: 15px;
+}
+.left-content .text2 {
+  float: right;
+  text-align: right;
+}
+.left-content img {
+  margin-top: 35%;
+  width: auto;
+  height: auto;
+}
