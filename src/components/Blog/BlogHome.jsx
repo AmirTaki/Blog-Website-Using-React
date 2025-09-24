@@ -1,4 +1,10 @@
 const BlogHome = ( ) => {
+    const data = [
+        {
+            id : 1, 
+            titleOne : '',
+        }
+    ]
     return (
         <>
             <section className="home">
