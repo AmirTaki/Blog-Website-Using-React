@@ -23,7 +23,7 @@ const BlogHome = ( ) => {
                                     <h1>M</h1>
                                 </div>
                                 <div className="home-img">
-                                    <img src={src.cover} alt="" />
+                                    <img src={value.cover} alt="" />
                                 </div>
                                 <div className="text">
                                     <h1>{value.titleOne}</h1>
@@ -37,6 +37,9 @@ const BlogHome = ( ) => {
                                     <span>{value.name}</span>
                                 </div>
                                
+                               <div className="qrcode">
+                                <img src={value.qrCode} alt="" />
+                               </div>
                             </div>
                         )
                     })}
