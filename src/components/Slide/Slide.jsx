@@ -1,11 +1,13 @@
 import Sdata from "./Sdata"
 import "./styles.css"
 import Slider from "react-slick"
-// import "slick-carousel/slick/slick.css"
-// import "slick-carousel/slick/slick-theme.css"
+import React from "react";
+import "slick-carousel/slick/slick.css"
+import "slick-carousel/slick/slick-theme.css"
 
 
 const Slide = () => {
+    console.log("Slide component loaded");
     const settings = {
         dots: true,
         infinite: true,
