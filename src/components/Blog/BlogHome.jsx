@@ -25,6 +25,15 @@ const BlogHome = ( ) => {
                                 <div className="home-img">
                                     <img src={src.cover} alt="" />
                                 </div>
+                                <div className="text">
+                                    <h1>{value.titleOne}</h1>
+                                    <p>{value.paraOne}</p>
+                                    <span>{value.name}</span>
+                                </div>
+                                <div className="text">
+                                    <h1>{value.titleOne}</h1>
+                                    <p>{value.paraOne}</p>
+                                </div>
                             </div>
                         )
                     })}
