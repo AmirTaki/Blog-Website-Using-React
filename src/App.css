@@ -9,3 +9,21 @@
 body {
   font-family: "Poppins", sans-serif;
 }
+
+
+h1,
+h2 {
+  font-family: "Playfair Display", serif;
+}
+.row {
+  width: 50%;
+}
+a {
+  text-decoration: none;
+  color: black;
+}
+span {
+  color: crimson;
+  font-weight: 400;
+  text-transform: capitalize;
+}
