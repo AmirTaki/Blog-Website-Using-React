@@ -1,6 +1,6 @@
 import React from "react"
 import Sdata from "../Slide/Sdata"
-import "../Slide/style.css"
+import "../Slide/styles.css"
 
 const CardTwo = () => {
   return (
