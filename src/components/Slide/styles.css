@@ -13,3 +13,23 @@
   width: 50%;
   padding: 60px 0 70px 30px;
 }
+
+.slick-dots li button::before {
+  font-size: 50px;
+}
+/*
+.slick-dots li.slick-active button:before {
+  color: black !important;
+}
+*/
+/*----------card two----*/
+.CardTwo.slide .box:nth-child(even) {
+  flex-direction: row-reverse;
+}
+.CardTwo.slide .img {
+  padding: 10px;
+}
+.CardTwo.slide .img img:hover {
+  transform: none;
+}
+/*----------card two----*/
