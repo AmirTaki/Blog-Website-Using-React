@@ -2,8 +2,8 @@ import Sdata from "./Sdata"
 import "./styles.css"
 import Slider from "react-slick"
 import React from "react";
-import "slick-carousel/slick/slick.css"
-import "slick-carousel/slick/slick-theme.css"
+// import "slick-carousel/slick/slick.css"
+// import "slick-carousel/slick/slick-theme.css"
 
 
 const Slide = () => {
