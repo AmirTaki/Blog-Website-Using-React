@@ -1,4 +1,6 @@
 import Slide from "../Slide/Slide";
+import Card from "./Card";
+import CardTwo from "./CardTwo";
 
 const BlogHome = ( ) => {
     const data = [
@@ -48,6 +50,9 @@ const BlogHome = ( ) => {
                 </div>
                 <div className="right-content">
                     <Slide />
+                    <Card />
+                    <CardTwo />
+                    {/* <Footer /> */}
                 </div>
             </section>
         </>
