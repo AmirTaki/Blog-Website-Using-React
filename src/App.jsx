@@ -1,12 +1,14 @@
 
 import './App.css'
+import BlogHome from './components/Blog/BlogHome'
 
 function App() {
 
 
   return (
     <>
-      npm
+      <h1>BlogHome</h1>
+      <BlogHome />
     </>
   )
 }
