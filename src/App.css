@@ -104,3 +104,11 @@ h2 {
   width: auto;
   height: auto;
 }
+
+/*-------right-content----------*/
+.right-content {
+  padding: 40px;
+  color: #000;
+  position: absolute;
+  right: 0;
+}
